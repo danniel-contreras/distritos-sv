@@ -116,7 +116,7 @@ Obtiene todos los distritos de un municipio.
 ### Ejemplo
 
 ```ts
-const distritos = listDistritos("06", "14");
+const distritos = listDistritos("06", "23");
 ```
 
 ---
@@ -189,7 +189,7 @@ Si no existe devuelve:
 ### Ejemplo
 
 ```ts
-const municipio = buscarMunicipio("06", "14");
+const municipio = buscarMunicipio("06", "23");
 ```
 
 ---
@@ -227,7 +227,7 @@ Si no existe devuelve:
 ### Ejemplo
 
 ```ts
-const distrito = buscarDistrito("06", "14", "01");
+const distrito = buscarDistrito("06", "23", "14");
 ```
 
 ---
@@ -253,7 +253,7 @@ string
 ### Ejemplo
 
 ```ts
-const direccion = formatearDireccion("06", "14", "01");
+const direccion = formatearDireccion("06", "23", "14");
 
 console.log(direccion);
 ```
@@ -283,15 +283,15 @@ const departamentos = listaDepartamentos();
 
 const municipios = listaMunicipios("06");
 
-const distritos = listDistritos("06", "14");
+const distritos = listDistritos("06", "23");
 
 const departamento = buscarDepartamento("06");
 
-const municipio = buscarMunicipio("06", "14");
+const municipio = buscarMunicipio("06", "23");
 
-const distrito = buscarDistrito("06", "14", "01");
+const distrito = buscarDistrito("06", "23", "14");
 
-const direccion = formatearDireccion("06", "14", "01");
+const direccion = formatearDireccion("06", "23", "14");
 ```
 
 ---
